@@ -1,0 +1,25 @@
+{
+  "name": "wonderdev-portfolio",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "svelte-kit sync"
+  },
+  "dependencies": {
+    "@sveltejs/adapter-vercel": "6.3.3",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@sveltejs/kit": "^2.5.0",
+    "@sveltejs/vite-plugin-svelte": "^3.1.0",
+    "svelte": "^4.2.15",
+    "vite": "^5.2.0"
+  }
+}
